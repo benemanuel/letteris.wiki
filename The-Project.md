@@ -10,7 +10,8 @@ Sefer Torah Neviʼim u-Khetuvim : meduyaḳ heṭev ʻal pi ha-Masorah<br>
 "Mesora" are in a separate file Comments_utf8.txt
 
 ### Editing comments
- are in separate files for individual books (might move to wiki pages as needed) eg: Genesis_editing.txt
+ Are in separate files for individual books (might move to wiki pages as needed) eg: Genesis_editing.txt <br>
+ In some fonts Holam Hasher merges with the Shin dot, in words such as חֹשֶׁךְ or with the Sin dot, as in שֹׂבַע (These dots may or may not appear merged on your screen, as that depends on your device's Hebrew font.) The Lettris does not have these "double dots" and the Holam isn't printed AT ALL in these cases.
 
 # Resources used:
 See scans of different prints of the Letteris Bible in Resources folder.
