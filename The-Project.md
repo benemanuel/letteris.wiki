@@ -3,6 +3,8 @@
 Sefer Torah Neviʼim u-Khetuvim : meduyaḳ heṭev ʻal pi ha-Masorah<br>
 הוגה בעיון נמרץ על ידי מאיר הלוי לעטעריס. לעטעריס.  <br>
 
+## Html files of Project
+[Html file of project](http://geulah.org.il/HaTanach)
 ## Working notes
 ### Please edit only the individual books.
  The full text is overwritten by the individual books.
