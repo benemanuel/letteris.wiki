@@ -3,4 +3,4 @@ Verses done {{#expr:8720+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6}} <br>
 Percent finished {{#expr:((8720+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*100}}% <br>
 Total Books 39 <br>
 Books done 10 <br>
-Percent finished {{#expr:(9/39)*100}}% <br>
+Percent finished {{#expr:(10/39)*100}}% <br>
