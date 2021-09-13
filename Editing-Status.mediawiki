@@ -1,6 +1,7 @@
 Total Verses 23213 <br>
-Verses done {{#expr:10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6}} <br>
+The calculations have been ditched as editing is no longer from beginning to end.<br>
+last calculation was Verses done {{#expr:10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6}} <br>
 Percent finished {{#expr:((10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*100}}% <br>
 Total Books 39 <br>
-Books done 11 <br>
-Percent finished {{#expr:(10/39)*100}}% <br>
+Books done 13 <br>
+Percent finished {{#expr:(13/39)*100}}% <br>
