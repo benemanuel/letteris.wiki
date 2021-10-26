@@ -6,9 +6,7 @@ Total Books 39 <br>
 Books done 13 <br>
 Percent finished {{#expr:(13/39)*100}}% <br>
 <span style="font-size:21px">☐</span> 
-<input type="checkbox"> Item A.<br>
-<input type="checkbox"> Item B.<br>
-<input type="checkbox"> Item C.<br>
+
 Editing order <br>
 #Genesis
 #Exodus
