@@ -1,15 +1,7 @@
 Total Verses 23213 <br>
-The calculations have been ditched as editing is no longer from beginning to end.<br>
-last calculation was Verses done {{#expr:10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6}} <br>
-Percent finished {{#expr:((10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*100}}% <br>
-Total Books 39 <br>
-Books done 13 <br>
-Percent finished {{#expr:(13/39)*100}}% <br>
-
 
 Editing order <br>
 #<span style="font-size:21px">☑</span> Genesis
-#<span style="font-size:21px">☑</span> Job
 #<span style="font-size:21px">☑</span> Exodus
 #<span style="font-size:21px">☑</span> Leviticus
 #<span style="font-size:21px">☑</span> Numbers
@@ -18,11 +10,12 @@ Editing order <br>
 #<span style="font-size:21px">☑</span> Judges
 #<span style="font-size:21px">☑</span> Ruth
 #<span style="font-size:21px">☑</span> 1st and 2nd Samuel
+#<span style="font-size:21px">☑</span> 1st and 2nd Kings
+#<span style="font-size:21px">☑</span> 1st and 2nd Chronicles
 #<span style="font-size:21px">☐</span> Psalms
 #<span style="font-size:21px">☐</span> Proverbs
 #<span style="font-size:21px">☐</span> Ecclesiastes
-#<span style="font-size:21px">☐</span> 1st and 2nd Kings
-#<span style="font-size:21px">☐</span> 1st and 2nd Chronicles
+#<span style="font-size:21px">☐</span> Job
 #<span style="font-size:21px">☐</span> Obadiah
 #<span style="font-size:21px">☐</span> Joel
 #<span style="font-size:21px">☐</span> Jonah
