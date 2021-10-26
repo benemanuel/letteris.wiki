@@ -5,3 +5,40 @@ Percent finished {{#expr:((10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*1
 Total Books 39 <br>
 Books done 13 <br>
 Percent finished {{#expr:(13/39)*100}}% <br>
+
+Editing order <br>
+#Genesis
+#Exodus
+#Leviticus
+#Numbers
+#Deuteronomy
+#Joshua
+#Judges
+#Ruth
+#1st and 2nd Samuel
+#1st and 2nd Kings
+#1st and 2nd Chronicles
+#Psalms
+#Proverbs
+#Ecclesiastes
+#Job
+#Obadiah
+#Joel
+#Jonah
+#Amos
+#Hosea
+#Isaiah
+#Micah
+#Nahum
+#Habakkuk
+#Zephaniah
+#Jeremiah
+#Lamentations
+#Daniel
+#Ezekiel
+#Haggai
+#Zechariah
+#Esther
+#Ezra
+#Nehemiah
+#Malachi
