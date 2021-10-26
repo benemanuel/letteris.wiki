@@ -8,16 +8,16 @@ Percent finished {{#expr:(13/39)*100}}% <br>
 
 
 Editing order <br>
-#<span style="font-size:21px">☐</span> Genesis
-#<span style="font-size:21px">☐</span> Job
-#<span style="font-size:21px">☐</span> Exodus
-#<span style="font-size:21px">☐</span> Leviticus
-#<span style="font-size:21px">☐</span> Numbers
-#<span style="font-size:21px">☐</span> Deuteronomy
-#<span style="font-size:21px">☐</span> Joshua
-#<span style="font-size:21px">☐</span> Judges
-#<span style="font-size:21px">☐</span> Ruth
-#<span style="font-size:21px">☐</span> 1st and 2nd Samuel
+#<span style="font-size:21px">☑</span> Genesis
+#<span style="font-size:21px">☑</span> Job
+#<span style="font-size:21px">☑</span> Exodus
+#<span style="font-size:21px">☑</span> Leviticus
+#<span style="font-size:21px">☑</span> Numbers
+#<span style="font-size:21px">☑</span> Deuteronomy
+#<span style="font-size:21px">☑</span> Joshua
+#<span style="font-size:21px">☑</span> Judges
+#<span style="font-size:21px">☑</span> Ruth
+#<span style="font-size:21px">☑</span> 1st and 2nd Samuel
 #<span style="font-size:21px">☐</span> Psalms
 #<span style="font-size:21px">☐</span> Proverbs
 #<span style="font-size:21px">☐</span> Ecclesiastes
