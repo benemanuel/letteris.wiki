@@ -18,7 +18,7 @@ Editing order <br>
 #1st and 2nd Samuel
 #1st and 2nd Kings
 #1st and 2nd Chronicles
-#Psalms
+:#Psalms
 #Proverbs
 #Ecclesiastes
 #Job
