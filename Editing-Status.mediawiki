@@ -5,7 +5,10 @@ Percent finished {{#expr:((10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*1
 Total Books 39 <br>
 Books done 13 <br>
 Percent finished {{#expr:(13/39)*100}}% <br>
-
+<span style="font-size:21px">☐</span> 
+<input type="checkbox"> Item A.<br>
+<input type="checkbox"> Item B.<br>
+<input type="checkbox"> Item C.<br>
 Editing order <br>
 #Genesis
 #Exodus
@@ -18,7 +21,7 @@ Editing order <br>
 #1st and 2nd Samuel
 #1st and 2nd Kings
 #1st and 2nd Chronicles
-:#Psalms
+#Psalms
 #Proverbs
 #Ecclesiastes
 #Job
