@@ -5,41 +5,41 @@ Percent finished {{#expr:((10256+5+17+6+15+6+10+8+13+5+22+8+9+3+3+14+6)/23213)*1
 Total Books 39 <br>
 Books done 13 <br>
 Percent finished {{#expr:(13/39)*100}}% <br>
-<span style="font-size:21px">☐</span> 
+
 
 Editing order <br>
-#Genesis
-#Exodus
-#Leviticus
-#Numbers
-#Deuteronomy
-#Joshua
-#Judges
-#Ruth
-#1st and 2nd Samuel
-#1st and 2nd Kings
-#1st and 2nd Chronicles
-#Psalms
-#Proverbs
-#Ecclesiastes
-#Job
-#Obadiah
-#Joel
-#Jonah
-#Amos
-#Hosea
-#Isaiah
-#Micah
-#Nahum
-#Habakkuk
-#Zephaniah
-#Jeremiah
-#Lamentations
-#Daniel
-#Ezekiel
-#Haggai
-#Zechariah
-#Esther
-#Ezra
-#Nehemiah
-#Malachi
+#<span style="font-size:21px">☐</span> Genesis
+#<span style="font-size:21px">☐</span> Job
+#<span style="font-size:21px">☐</span> Exodus
+#<span style="font-size:21px">☐</span> Leviticus
+#<span style="font-size:21px">☐</span> Numbers
+#<span style="font-size:21px">☐</span> Deuteronomy
+#<span style="font-size:21px">☐</span> Joshua
+#<span style="font-size:21px">☐</span> Judges
+#<span style="font-size:21px">☐</span> Ruth
+#<span style="font-size:21px">☐</span> 1st and 2nd Samuel
+#<span style="font-size:21px">☐</span> Psalms
+#<span style="font-size:21px">☐</span> Proverbs
+#<span style="font-size:21px">☐</span> Ecclesiastes
+#<span style="font-size:21px">☐</span> 1st and 2nd Kings
+#<span style="font-size:21px">☐</span> 1st and 2nd Chronicles
+#<span style="font-size:21px">☐</span> Obadiah
+#<span style="font-size:21px">☐</span> Joel
+#<span style="font-size:21px">☐</span> Jonah
+#<span style="font-size:21px">☐</span> Amos
+#<span style="font-size:21px">☐</span> Hosea
+#<span style="font-size:21px">☐</span> Isaiah
+#<span style="font-size:21px">☐</span> Micah
+#<span style="font-size:21px">☐</span> Nahum
+#<span style="font-size:21px">☐</span> Habakkuk
+#<span style="font-size:21px">☐</span> Zephaniah
+#<span style="font-size:21px">☐</span> Jeremiah
+#<span style="font-size:21px">☐</span> Lamentations
+#<span style="font-size:21px">☐</span> Daniel
+#<span style="font-size:21px">☐</span> Ezekiel
+#<span style="font-size:21px">☐</span> Haggai
+#<span style="font-size:21px">☐</span> Zechariah
+#<span style="font-size:21px">☐</span> Esther
+#<span style="font-size:21px">☐</span> Ezra
+#<span style="font-size:21px">☐</span> Nehemiah
+#<span style="font-size:21px">☐</span> Malachi
