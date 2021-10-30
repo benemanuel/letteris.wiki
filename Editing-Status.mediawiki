@@ -12,7 +12,7 @@ Editing order <br>
 #<span style="font-size:21px">☑</span> 1st and 2nd Samuel
 #<span style="font-size:21px">☑</span> 1st and 2nd Kings
 #<span style="font-size:21px">☑</span> 1st and 2nd Chronicles
-#<span style="font-size:21px">☐</span> Psalms
+#<span style="font-size:21px">☑</span> Psalms
 #<span style="font-size:21px">☐</span> Proverbs
 #<span style="font-size:21px">☐</span> Ecclesiastes
 #<span style="font-size:21px">☐</span> Job
