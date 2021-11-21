@@ -1,4 +1,5 @@
 Total Verses 23213 <br>
+See also [[https://github.com/benemanuel/letteris/blob/master/Tools/work%20progress.xlsx]]<br>
 
 Editing order <br>
 #<span style="font-size:21px">☑</span> Genesis
