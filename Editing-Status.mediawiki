@@ -22,7 +22,7 @@ Editing order <br>
 #<span style="font-size:21px">☑</span> Jonah
 #<span style="font-size:21px">☑</span> Amos
 #<span style="font-size:21px">☑</span> Hosea
-#<span style="font-size:21px">☐</span> Isaiah
+#<span style="font-size:21px">☑</span> Isaiah
 #<span style="font-size:21px">☑</span> Micah
 #<span style="font-size:21px">☑</span> Nahum
 #<span style="font-size:21px">☑</span> Habakkuk
