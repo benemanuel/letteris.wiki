@@ -31,7 +31,7 @@ Editing order <br>
 #<span style="font-size:21px">☑</span> Lamentations
 #<span style="font-size:21px">☑</span> Ezekiel
 #<span style="font-size:21px">☐</span> Haggai
-#<span style="font-size:21px">☐</span> Zephaniah
+#<span style="font-size:21px">☑</span> Zephaniah
 #<span style="font-size:21px">☐</span> Zechariah
 #<span style="font-size:21px">☐</span> Esther
 #<span style="font-size:21px">☐</span> Ezra
