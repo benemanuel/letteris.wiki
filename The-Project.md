@@ -9,15 +9,15 @@ Sefer Torah Neviʼim u-Khetuvim : meduyaḳ heṭev ʻal pi ha-Masorah<br>
 ### Please edit only the individual books.
  The full text is overwritten by the individual books.
 ### Letteris comments 
-"Mesora" are in a separate file Comments_utf8.txt
+"Mesora" are in a separate file Comments_utf8.utf8_txt
 
-### Editing comments
- Are in separate files for individual books (might move to wiki pages as needed) eg: Genesis_editing.txt <br>
+### Editors comments
+are in a separate file Editornotes_utf8.utf8_txt<br>
  In some fonts Holam Hasher merges with the Shin dot, in words such as חֹשֶׁךְ or with the Sin dot, as in שֹׂבַע (These dots may or may not appear merged on your screen, as that depends on your device's Hebrew font.) The Lettris does not have these "double dots" and the Holam isn't printed AT ALL in these cases.
 
 # Resources used:
 See scans of different prints of the Letteris Bible in Resources folder.<br>
-[Source WLC Tanach from Unbound ](http://unbound.biola.edu/downloads/bibles/wlc.zip)
+[Source used for bases of work is WLC Tanach from Unbound ](http://unbound.biola.edu/downloads/bibles/wlc.zip)
 
 
 # Tools used (recommended) See tools in Tools folder
