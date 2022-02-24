@@ -18,11 +18,7 @@ are in a separate file Editornotes_utf8.utf8_txt<br>
  In some fonts Holam Hasher merges with the Shin dot, in words such as חֹשֶׁךְ or with the Sin dot, as in שֹׂבַע (These dots may or may not appear merged on your screen, as that depends on your device's Hebrew font.) The Lettris does not have these "double dots" and the Holam isn't printed AT ALL in these cases.
 
 # Resources used:
-See scans of different prints of the Letteris Bible in Resources folder.<br>
-
-[Scan of Letteris 1882 Edition](https://upload.wikimedia.org/wikipedia/commons/8/80/Letteris-1882.pdf)<br>
-[Scan of The Holy Bible in the Original Hebrew and Greek 1888 Edition two columns](https://upload.wikimedia.org/wikipedia/commons/1/13/Bible-Hebrew-Greek-1888-IA.pdf)<br>
-[Hebrew Publishing Company's 1910 reprint](https://ia802300.us.archive.org/15/items/Letteris_Tanakh/Letteris_Tanakh.pdf)<br>
+See scans of different prints of the Letteris Bible in [Resources folder](https://github.com/benemanuel/letteris/tree/master/Resources).<br>
 
 [Source used for bases of work is WLC Tanach from Unbound ](http://unbound.biola.edu/downloads/bibles/wlc.zip)
 
