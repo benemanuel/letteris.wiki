@@ -11,10 +11,10 @@ Sefer Torah Neviʼim u-Khetuvim : meduyaḳ heṭev ʻal pi ha-Masorah<br>
 ### Please edit only the individual books.
  The full text is overwritten by the individual books.
 ### Letteris comments 
-"Mesora" are in a separate file Comments_utf8.utf8_txt
+"Mesora" are in a separate file [Comments_utf8.utf8_txt](https://github.com/benemanuel/letteris/blob/master/Comments_utf8.utf8_txt)
 
 ### Editors comments
-are in a separate file Editornotes_utf8.utf8_txt<br>
+are in a separate file [Editornotes_utf8.utf8_txt](https://github.com/benemanuel/letteris/blob/master/Editornotes_utf8.utf8_txt)<br>
  In some fonts Holam Hasher merges with the Shin dot, in words such as חֹשֶׁךְ or with the Sin dot, as in שֹׂבַע (These dots may or may not appear merged on your screen, as that depends on your device's Hebrew font.) The Lettris does not have these "double dots" and the Holam isn't printed AT ALL in these cases.
 
 # Resources used:
@@ -24,10 +24,9 @@ See scans of different prints of the Letteris Bible in [Resources folder](https:
 
 
 # Tools used (recommended) See tools in Tools folder
-- Github desktop: to download and update with the main data
-- BabelPad: to edit UTF8 files easily
-- BabelMap: a tool to see character mappings (not necessary)
-- EzraSIL251: Font with good placing of Nikudot and Taamim
+- [BabelPad](https://www.babelstone.co.uk/Software/BabelPad.html): to edit UTF8 files easily
+- [BabelMap](https://www.babelstone.co.uk/Software/BabelMap.html): a tool to see character mappings (not necessary)
+- [EzraSIL](https://software.sil.org/ezra/): Font with good placing of Nikudot and Taamim
 
 # Hebrew unicode
 - https://unicode.org/charts/PDF/U0590.pdf
