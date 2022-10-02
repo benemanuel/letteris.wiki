@@ -1,3 +1,4 @@
 Total Verses 23213 <br>
-First Pass finished
+First Pass finished <br>
+To edit and recompile please check and run tools\rebuild.cmd <br>
 
