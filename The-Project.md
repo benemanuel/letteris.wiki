@@ -11,7 +11,8 @@ Sefer Torah Neviʼim u-Khetuvim : meduyaḳ heṭev ʻal pi ha-Masorah<br>
 ### Please edit only the individual books.
  The full text is overwritten by the individual books.
 ### Letteris comments 
-"Mesora" are in a separate file [Comments_utf8.utf8_txt](https://github.com/benemanuel/letteris/blob/master/Comments_utf8.utf8_txt)
+"Mesora" are in a separate file [Comments_full.csv](https://github.com/benemanuel/letteris/blob/master/Comments_full.csv)<br>
+this file lists book,chap,verse,word number in verse,word
 
 ### Editors comments
 are in a separate file [Editornotes_utf8.utf8_txt](https://github.com/benemanuel/letteris/blob/master/Editornotes_utf8.utf8_txt)<br>
