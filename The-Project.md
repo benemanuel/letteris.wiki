@@ -25,8 +25,8 @@ Erfurt 3.' - Prof. Harry M. Orlinsky
 The Music of the Bible was discovered using the Letteris Bible 'They were deciphered from the musical signs of the Hebraic Bible, a study I was able to conclude, after many years of laborious but fascinating research.
 These signs still appear (next to another group of signs: the vowel points) in the complete editions of the Bible that are faithful, according to religious authority, to the traditional version known as the "Masoretic" one. Certain Bibles are not considered as such, as they include manifest modifications among which the following are relevant to our subject: shifting, intervention and suppression of signs, changes which the revealed music show to be incompatible).' [INTRODUCTION DECIPHERING THE MUSICAL SIGNS OF THE BIBLE - Suzanne HAIK-VANTOURA](https://shirhashirim.org.il/intro_e/)
 
-## Html files of Project
-[Html file of project](http://geulah.org.il/HaTanach)
+## Html files of Project with additional tools
+[Html file of project](http://tanach.geulah.org.il/)
 ## Working notes
 ### Please edit only the individual books.
  The full text is overwritten by the individual books.
